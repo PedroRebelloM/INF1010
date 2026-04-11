@@ -41,6 +41,15 @@ void ordenaVetor(int vetor[100], int tamanho) {
     }
 }
 
+int *popularArvore(int vetor[100]) {
+    if(vetor == NULL) {
+        return -1;
+    }
+
+    Nodo *no = (Nodo*)malloc(sizeof(Nodo));
+
+}
+
 int main(void){
     int vetor[100];
     int tamanhoVetor;
