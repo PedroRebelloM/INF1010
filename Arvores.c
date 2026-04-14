@@ -130,12 +130,12 @@ void imprimeSimetrica(Nodo* raiz) {
     }
 }
 
-void imprimePorNivel(Nodo* raiz) {
+void imprimePorNivel(Nodo* raiz, int tamanho) {
     if (raiz == NULL) {
         return;
     }
 
-    Nodo* fila[100]; 
+    Nodo* fila[tamanho]; 
     int inicio = 0; 
     int fim = 0;   
 
@@ -182,7 +182,7 @@ int main(void){
     printf("\n");
 
     printf("Por nível: ");
-    imprimePorNivel(raiz);
+    imprimePorNivel(raiz,tamanhoVetor);
     printf("\n");
 
     return 0;
